@@ -1,0 +1,160 @@
+/* ===============================================================
+   assets/style.css
+   CSS eksternal halaman publik portofolio.
+   Palet: kertas hangat, tinta gelap, aksen hijau zamrud.
+   =============================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding-top: 4.5rem; /* ruang untuk navbar fixed-top */
+    background-color: #F2EFE9;
+    color: #1F201D;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Bagian yang dituju anchor tidak tertutup navbar */
+section[id] {
+    scroll-margin-top: 4.5rem;
+}
+
+h1, h2, h3 {
+    letter-spacing: -0.02em;
+}
+
+/* ---------- Warna aksen ---------- */
+.text-accent,
+.brand-dot {
+    color: #1F6E5C;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-porto {
+    background-color: rgba(248, 246, 241, 0.95);
+    border-bottom: 1px solid #DCD8CE;
+    backdrop-filter: blur(6px);
+}
+
+.navbar-porto .navbar-brand,
+.navbar-porto .nav-link {
+    color: #1F201D;
+}
+
+.navbar-porto .nav-link:hover,
+.navbar-porto .nav-link:focus {
+    color: #1F6E5C;
+}
+
+/* ---------- Hero / jumbotron ---------- */
+.hero-section {
+    padding: 2rem 0 3rem;
+}
+
+.jumbotron-porto {
+    background: linear-gradient(170deg, #EBE7DD 0%, #F6F4EE 100%);
+    border-color: #DCD8CE;
+}
+
+.stat-box {
+    background-color: #FFFDF9;
+    border: 1px solid #DCD8CE;
+}
+
+/* ---------- Bagian Tim & Project ---------- */
+.section-team {
+    padding: 3rem 0;
+    background-color: #F8F6F1;
+    border-top: 1px solid #E2DED4;
+    border-bottom: 1px solid #E2DED4;
+}
+
+.section-projects {
+    padding: 3rem 0;
+}
+
+/* ---------- Kartu ---------- */
+.member-card,
+.project-card {
+    background-color: #FFFDF9;
+    border: 1px solid #DCD8CE;
+    border-radius: 1rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.member-card:hover,
+.project-card:hover {
+    transform: translateY(-3px);
+    border-color: #1F6E5C;
+    box-shadow: 0 0.5rem 1rem rgba(31, 32, 29, 0.08);
+}
+
+/* Judul project yang bisa diklik (seluruh kartu lewat stretched-link) */
+.project-card .stretched-link:hover,
+.project-card .stretched-link:focus {
+    color: #1F6E5C;
+}
+
+.member-photo {
+    width: 100%;
+    aspect-ratio: 4 / 4.3;
+    object-fit: cover;
+}
+
+.member-placeholder {
+    background-color: #E7E3DA;
+}
+
+.project-thumb {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* ---------- Tombol ---------- */
+.btn-dark {
+    background-color: #1F201D;
+    border-color: #1F201D;
+}
+
+.btn-dark:hover,
+.btn-dark:focus {
+    background-color: #1F6E5C;
+    border-color: #1F6E5C;
+}
+
+.btn-outline-dark {
+    color: #1F201D;
+    border-color: #1F201D;
+}
+
+.btn-outline-dark:hover,
+.btn-outline-dark:focus {
+    background-color: #1F6E5C;
+    border-color: #1F6E5C;
+    color: #FFFFFF;
+}
+
+/* ---------- Card panel (halaman login, registrasi, dashboard) ---------- */
+.auth-box {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.panel-porto {
+    background-color: #FFFDF9;
+    border: 1px solid #DCD8CE;
+    border-radius: 1rem;
+}
+
+.form-control:focus {
+    border-color: #1F6E5C;
+    box-shadow: 0 0 0 0.25rem rgba(31, 110, 92, 0.15);
+}
+
+/* ---------- Footer ---------- */
+.footer-porto {
+    background-color: #ECE8DF;
+    border-color: #DCD8CE;
+}
