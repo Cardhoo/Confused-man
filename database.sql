@@ -1,4 +1,4 @@
-portofolio_timportofolio_tim-- =====================================================================
+-- portofolio_timportofolio_tim-- =====================================================================
 -- database.sql — Portofolio Tim (Web Programming 1)
 -- Database: portofolio_tim — 3 tabel: users, anggota, karya
 -- Import lewat phpMyAdmin (tab SQL) atau: mysql -u root < database.sql
