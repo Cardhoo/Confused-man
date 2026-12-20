@@ -2,8 +2,6 @@
 
 Website portofolio kelompok mata kuliah **Web Pemrograman** berbasis **PHP native (prosedural)**, **MySQLi**, **Bootstrap 5 lokal**, CSS eksternal, dan JavaScript dasar.
 
-Tidak memakai Tailwind, PDO, framework, CDN, AJAX, atau API pihak ketiga.
-
 ## Fitur
 
 - **Beranda** (`index.php`): navbar, jumbotron, 4 kartu anggota, dan kartu project/karya.
