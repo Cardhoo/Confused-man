@@ -1,4 +1,4 @@
--- portofolio_timportofolio_tim-- =====================================================================
+portofolio_timportofolio_tim-- =====================================================================
 -- database.sql — Portofolio Tim (Web Programming 1)
 -- Database: portofolio_tim — 3 tabel: users, anggota, karya
 -- Import lewat phpMyAdmin (tab SQL) atau: mysql -u root < database.sql
@@ -83,3 +83,6 @@ INSERT INTO karya (anggota_id, judul, deskripsi, teknologi, tipe, link) VALUES
 (4, 'Sistem Peminjaman Buku',
  'Sistem pencatatan peminjaman dan pengembalian buku berbasis web dengan validasi form.',
  'PHP, MySQL, JavaScript', 'GitHub', 'https://github.com/faizganteng');
+(5, 'Sistem Peminjaman Alat Camping.',
+  'Aplikasi web sederhana berbasis PHP dan MySQL untuk mengelola penyewaan perlengkapan camping—mulai dari pendataan barang, pelanggan, transaksi sewa, pengembalian, hingga pencetakan invoice.'
+  'PHP, MySQL', 'GitHub', 'https://github.com/zakifannani22/sewa-camping')
